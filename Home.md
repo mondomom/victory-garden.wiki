@@ -33,5 +33,5 @@ I2C SCL - there's a 10K pullup to VIN
 https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test
   * Before continuing make sure your board's lib folder has:
 
-    adafruit_seesaw.mpy
-    adafruit_bus_device
+    *  adafruit_seesaw.mpy
+    *  adafruit_bus_device
