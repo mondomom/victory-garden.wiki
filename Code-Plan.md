@@ -1,5 +1,5 @@
 ## Timer Function
-You can also do:
+You can also do this to wait for 5 minutes:
 
 import time
 
