@@ -17,8 +17,11 @@
 
 
 GND - power and logic ground
+
 VIN - 3-5V DC (use the same power voltage as you would for I2C logic)
+
 I2C SDA - there's a 10K pullup to VIN
+
 I2C SCL - there's a 10K pullup to VIN
 
 ## Peristatic Pump
