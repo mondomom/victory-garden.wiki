@@ -6,8 +6,7 @@
     * I2C0 SDA pin 1
     * I2C0 SCL pin 2
     * GND pin 3
-
-   
+    * 3.3V out pin 36
 
 ## Soil Sensor
   * capacitive soil sensor, I2C type - 5V?  3.3V?
