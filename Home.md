@@ -7,6 +7,7 @@
     * I2C0 SCL pin 2
     * GND pin 3
     * 3.3V out pin 36
+    * GP2 pin 4 (for LED - will become "pump on")
 
 ## Soil Sensor
   * capacitive soil sensor, I2C type - 5V?  3.3V?
