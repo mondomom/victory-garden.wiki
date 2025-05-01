@@ -15,6 +15,7 @@
     The default address is 0x36, but you can select between 0x36 and 0x39 inclusive by shorting AD0 (to add 1 to the address) and/or AD1 (to add 2 to the address)
 
 
+
 GND - power and logic ground
 
 VIN - 3-5V DC (use the same power voltage as you would for I2C logic)
@@ -30,3 +31,7 @@ I2C SCL - there's a 10K pullup to VIN
 
 ## Code Information
 https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test
+  * Before continuing make sure your board's lib folder has:
+
+    adafruit_seesaw.mpy
+    adafruit_bus_device
