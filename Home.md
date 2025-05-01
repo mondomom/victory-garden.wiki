@@ -27,3 +27,6 @@ I2C SCL - there's a 10K pullup to VIN
   * runs on 5V
   * I have a relay to run it, how to power the relay?
   * find the trailer power thingy!!
+
+## Code Information
+https://learn.adafruit.com/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor/python-circuitpython-test
